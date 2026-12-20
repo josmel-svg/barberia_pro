@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbería El Corte | Cortes, barba y estilo</title>
+  <meta name="description" content="Barbería con cortes clásicos y modernos, arreglo de barba y reservas por WhatsApp.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✂️%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="cabecera" id="cabecera">
+    <a href="#inicio" class="logo">✂️ El Corte</a>
+    <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#contacto" class="menu-cta">Reservar</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== PORTADA ========== -->
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <p class="hero-etiqueta">Barbería profesional</p>
+        <h1>Tu mejor corte,<br><span>sin esperas</span></h1>
+        <p class="hero-texto">Cortes clásicos y modernos, arreglo de barba y atención con cita. Reserva en un clic por WhatsApp.</p>
+        <div class="hero-botones">
+          <a class="boton boton-principal" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+          <a class="boton boton-secundario" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-datos">
+        <span>💈 Atención con cita</span>
+        <span>⏱️ Sin esperas</span>
+        <span>📍 Cerca de ti</span>
+      </div>
+    </section>
+
+    <!-- ========== SERVICIOS ========== -->
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta-seccion">Lo que hacemos</p>
+          <h2>Nuestros servicios</h2>
+          <p>Precios claros y atención con cita. Elige tu servicio y reserva por WhatsApp.</p>
+        </div>
+
+        <div class="servicios-grid">
+
+          <article class="servicio-tarjeta">
+            <div class="servicio-icono">✂️</div>
+            <h3>Corte clásico</h3>
+            <p>Corte a tijera o máquina, con acabado prolijo a tu gusto.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 20</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Corte%20cl%C3%A1sico" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+          <article class="servicio-tarjeta">
+            <div class="servicio-icono">💈</div>
+            <h3>Degradado (fade)</h3>
+            <p>Degradado limpio y moderno, con perfilado de contornos.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 25</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Degradado%20(fade)" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+          <article class="servicio-tarjeta destacado">
+            <span class="insignia">Más pedido</span>
+            <div class="servicio-icono">🔥</div>
+            <h3>Corte + barba</h3>
+            <p>El combo completo: corte, arreglo de barba y toalla caliente.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 35</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Corte%20%2B%20barba" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+          <article class="servicio-tarjeta">
+            <div class="servicio-icono">🧔</div>
+            <h3>Arreglo de barba</h3>
+            <p>Perfilado, recorte y cuidado para una barba bien definida.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 15</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Arreglo%20de%20barba" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+          <article class="servicio-tarjeta">
+            <div class="servicio-icono">🪒</div>
+            <h3>Afeitado clásico</h3>
+            <p>Afeitado a navaja con toalla caliente y productos para la piel.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 20</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Afeitado%20cl%C3%A1sico" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+          <article class="servicio-tarjeta">
+            <div class="servicio-icono">👦</div>
+            <h3>Corte niño</h3>
+            <p>Para los más pequeños, con paciencia y buen estilo.</p>
+            <div class="servicio-pie">
+              <span class="precio">S/ 15</span>
+              <a class="boton-reserva" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar:%20Corte%20ni%C3%B1o" target="_blank" rel="noopener">Reservar</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="nota-precios">Precios de ejemplo. Se ajustan a cada barbería.</p>
+      </div>
+    </section>
+
+    <!-- ========== GALERÍA ========== -->
+    <section class="seccion seccion-alt" id="galeria">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta-seccion">Nuestro trabajo</p>
+          <h2>Galería de cortes</h2>
+          <p>Algunos estilos y acabados. Toca una foto para verla más grande.</p>
+        </div>
+
+        <div class="galeria-grid">
+          <div class="galeria-item"><img src="foto3.jpg" alt="Corte de barbería, estilo 1" loading="lazy"></div>
+          <div class="galeria-item"><img src="foto4.jpg" alt="Corte de barbería, estilo 2" loading="lazy"></div>
+          <div class="galeria-item"><img src="foto5.jpg" alt="Corte de barbería, estilo 3" loading="lazy"></div>
+          <div class="galeria-item"><img src="foto6.jpg" alt="Corte de barbería, estilo 4" loading="lazy"></div>
+          <div class="galeria-item"><img src="foto7.jpg" alt="Corte de barbería, estilo 5" loading="lazy"></div>
+          <div class="galeria-item"><img src="foto8.jpg" alt="Corte de barbería, estilo 6" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== QUIÉNES SOMOS ========== -->
+    <section class="seccion" id="nosotros">
+      <div class="contenedor nosotros-grid">
+        <div class="nosotros-imagen">
+          <img src="foto2.jpg" alt="Interior de la barbería" loading="lazy">
+        </div>
+
+        <div class="nosotros-texto">
+          <p class="etiqueta-seccion">Quiénes somos</p>
+          <h2>Más que un corte, una experiencia</h2>
+          <p>Somos una barbería de barrio que combina la tradición de los cortes clásicos con las técnicas modernas. Aquí cada cliente recibe atención personalizada y un acabado cuidado, en un ambiente cómodo.</p>
+
+          <ul class="valores">
+            <li><strong>Puntualidad</strong><span>Atención con cita, sin esperas largas.</span></li>
+            <li><strong>Higiene</strong><span>Herramientas limpias y desinfectadas en cada servicio.</span></li>
+            <li><strong>Estilo a tu medida</strong><span>Te asesoramos para elegir el corte que más te favorece.</span></li>
+          </ul>
+
+          <a class="boton boton-principal" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">Reservar mi cita</a>
+          <p class="nota-demo">Texto de ejemplo: en una barbería real lo reemplazamos por su propia historia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIOS ========== -->
+    <section class="seccion seccion-alt" id="testimonios">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta-seccion">Opiniones</p>
+          <h2>Lo que dicen nuestros clientes</h2>
+        </div>
+
+        <div class="testimonios-grid">
+          <figure class="testimonio">
+            <div class="estrellas">★★★★★</div>
+            <blockquote>Excelente atención y muy puntuales. Salí con el corte que quería, sin esperar.</blockquote>
+            <figcaption>Carlos M.</figcaption>
+          </figure>
+
+          <figure class="testimonio">
+            <div class="estrellas">★★★★★</div>
+            <blockquote>La barba quedó perfecta. El local es cómodo y se nota la higiene.</blockquote>
+            <figcaption>Diego R.</figcaption>
+          </figure>
+
+          <figure class="testimonio">
+            <div class="estrellas">★★★★★</div>
+            <blockquote>Reservé por WhatsApp en un minuto y me atendieron a la hora. Totalmente recomendado.</blockquote>
+            <figcaption>Luis A.</figcaption>
+          </figure>
+        </div>
+
+        <p class="nota-demo centrado">Opiniones de ejemplo. En una barbería real se reemplazan por las de sus clientes.</p>
+      </div>
+    </section>
+
+    <!-- ========== HORARIOS ========== -->
+    <section class="seccion" id="horarios">
+      <div class="contenedor horarios-grid">
+        <div class="horarios-texto">
+          <p class="etiqueta-seccion">Cuándo visitarnos</p>
+          <h2>Horarios de atención</h2>
+          <p>Atendemos con cita para evitar esperas. Reserva tu turno por WhatsApp.</p>
+          <span class="estado" id="estado">Consultando horario...</span>
+        </div>
+
+        <ul class="lista-horarios">
+          <li data-dia="1"><span>Lunes</span><span>10:00 a. m. - 8:00 p. m.</span></li>
+          <li data-dia="2"><span>Martes</span><span>10:00 a. m. - 8:00 p. m.</span></li>
+          <li data-dia="3"><span>Miércoles</span><span>10:00 a. m. - 8:00 p. m.</span></li>
+          <li data-dia="4"><span>Jueves</span><span>10:00 a. m. - 8:00 p. m.</span></li>
+          <li data-dia="5"><span>Viernes</span><span>10:00 a. m. - 8:00 p. m.</span></li>
+          <li data-dia="6"><span>Sábado</span><span>9:00 a. m. - 9:00 p. m.</span></li>
+          <li data-dia="0"><span>Domingo</span><span>10:00 a. m. - 4:00 p. m.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="seccion seccion-alt" id="contacto">
+      <div class="contenedor contacto-caja">
+        <p class="etiqueta-seccion">Contacto</p>
+        <h2>Reserva tu cita</h2>
+        <p class="contacto-texto">Escríbenos por WhatsApp y te confirmamos tu horario.</p>
+
+        <div class="contacto-datos">
+          <div>📍 Av. Ejemplo 123, Lima</div>
+          <div>📞 +51 900 000 000</div>
+          <div>🕒 Atención todos los días</div>
+        </div>
+
+        <div class="hero-botones">
+          <a class="boton boton-principal" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+          <a class="boton boton-secundario" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ejemplo+123+Lima" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <p class="pie-logo">✂️ El Corte</p>
+    <p>Barbería profesional. Cortes, barba y estilo.</p>
+    <p class="pie-copia">© 2026 Barbería El Corte. Página de demostración.</p>
+  </footer>
+
+  <!-- ========== BOTÓN FLOTANTE DE WHATSAPP ========== -->
+  <a class="whatsapp-flotante" href="https://wa.me/51900000000?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <!-- ========== VISOR DE FOTOS ========== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ========== SCRIPT ========== -->
+  <script>
+    // Menú del celular
+    const boton = document.getElementById('menuBoton');
+    const menu = document.getElementById('menu');
+    const cabecera = document.getElementById('cabecera');
+
+    boton.addEventListener('click', () => {
+      const abierto = menu.classList.toggle('abierto');
+      boton.setAttribute('aria-expanded', abierto);
+      boton.textContent = abierto ? '✕' : '☰';
+    });
+
+    menu.querySelectorAll('a').forEach(enlace => {
+      enlace.addEventListener('click', () => {
+        menu.classList.remove('abierto');
+        boton.textContent = '☰';
+        boton.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Sombra de la cabecera al bajar
+    window.addEventListener('scroll', () => {
+      cabecera.classList.toggle('con-sombra', window.scrollY > 10);
+    });
+
+    // Visor de fotos de la galería
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+
+    document.querySelectorAll('.galeria-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('activo');
+      });
+    });
+
+    lightbox.addEventListener('click', () => lightbox.classList.remove('activo'));
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') lightbox.classList.remove('activo');
+    });
+
+    // Indicador "Abierto ahora"
+    const horarios = { 0: [10, 16], 1: [10, 20], 2: [10, 20], 3: [10, 20], 4: [10, 20], 5: [10, 20], 6: [9, 21] };
+    const ahora = new Date();
+    const dia = ahora.getDay();
+    const filaHoy = document.querySelector('[data-dia="' + dia + '"]');
+    if (filaHoy) filaHoy.classList.add('hoy');
+
+    const [abre, cierra] = horarios[dia];
+    const horaActual = ahora.getHours() + ahora.getMinutes() / 60;
+    const estado = document.getElementById('estado');
+
+    if (horaActual >= abre && horaActual < cierra) {
+      estado.textContent = 'Abierto ahora';
+      estado.classList.add('abierto-ahora');
+    } else {
+      estado.textContent = 'Cerrado ahora';
+    }
+  </script>
+
+</body>
+</html>
